@@ -1,0 +1,53 @@
+/* Global design system styles for the books.toscrape admin dashboard. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f7f2e8;
+  --panel: rgba(255, 255, 255, 0.78);
+  --panel-border: rgba(18, 23, 31, 0.08);
+  --text: #12171f;
+  --muted: #5c6676;
+  --accent: #bd5d38;
+  --accent-soft: #f3d3bf;
+  --success: #1b8a5a;
+  --warning: #c76d00;
+}
+
+html,
+body,
+#__next {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(circle at top left, rgba(189, 93, 56, 0.24), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(24, 160, 166, 0.18), transparent 32%),
+    linear-gradient(135deg, #f7f2e8 0%, #eff8f6 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.glass-panel {
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  backdrop-filter: blur(20px);
+}
+
+.json-scrollbar::-webkit-scrollbar {
+  width: 10px;
+}
+
+.json-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(18, 23, 31, 0.18);
+  border-radius: 999px;
+}

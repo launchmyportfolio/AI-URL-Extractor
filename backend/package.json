@@ -1,0 +1,42 @@
+{
+  "_comment": "Backend package definition for Ecommerce-AI-Scraper-Ollama.",
+  "name": "ecommerce-ai-scraper-ollama-backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/src/app.js",
+    "worker": "ts-node-dev --respawn --transpile-only src/workers/scrapeWorker.ts",
+    "worker:start": "node dist/src/workers/scrapeWorker.js",
+    "test": "jest --runInBand",
+    "playwright:install": "playwright install chromium"
+  },
+  "dependencies": {
+    "bullmq": "^5.10.3",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "ioredis": "^5.4.1",
+    "multer": "^2.1.1",
+    "pg": "^8.13.1",
+    "playwright": "^1.52.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/jest": "^29.5.14",
+    "@types/multer": "^1.4.13",
+    "@types/node": "^22.10.2",
+    "@types/pg": "^8.11.10",
+    "@types/supertest": "^6.0.3",
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.7.2"
+  }
+}
